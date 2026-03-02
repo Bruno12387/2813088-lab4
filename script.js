@@ -1,3 +1,5 @@
+const input=document.getElementById("country-input");
+const button=document.getElementById("search-btn");
 
 const getCountry=async (country)=>
 {
@@ -16,7 +18,6 @@ const getCountry=async (country)=>
             
         }
         spinner.style.display="none";
-        
        
 
     }catch(error)
@@ -24,7 +25,6 @@ const getCountry=async (country)=>
         console.log(error);
         alert("error loading country");
         const spinner=document.getElementById("loading-spinner");
-        spinner.style.display="none";
     }
 }
 
@@ -45,9 +45,6 @@ function displayBorder(country){
 
 }
 
-const input=document.getElementById("country-input");
-
-const button=document.getElementById("search-btn");
 button.addEventListener("click", () => {
     const spinner=document.getElementById("loading-spinner");
     spinner.style.display="block";
