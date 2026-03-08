@@ -9,7 +9,8 @@ const getCountry=async (country)=>
         const data=await response.json();
         displayCountry(data);
         const output=document.getElementById("bordering-countries");
-        output.innerHTML+=`<h2>Border Countries<h2>`
+        output.innerText='';
+        output.innerHTML+=`<h2>Border Countries<h2>`;
         for(let i=0;i<data[0].borders.length;i++)
         {
             const responseB=await fetch("https://restcountries.com/v3.1/alpha/"+data[0].borders[i]);
